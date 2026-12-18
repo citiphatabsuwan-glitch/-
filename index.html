@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manchester United Fan Club Thailand</title>
+    <style>
+        :root {
+            --mu-red: #DA291C;
+            --mu-dark: #1A1A1A;
+            --mu-gold: #FBE122;
+            --text-light: #FFFFFF;
+            --bg-gray: #F4F4F4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg-gray);
+            color: #333;
+            line-height: 1.6;
+        }
+        /* Header & Navbar */
+        header {
+            background-color: var(--mu-red);
+            color: var(--text-light);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--mu-gold);
+        }
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://unsplash.com') center/cover;
+            color: var(--text-light);
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--mu-gold);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: var(--mu-red);
+            color: var(--text-light);
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2.section-title {
+            border-left: 5px solid var(--mu-red);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            color: var(--mu-dark);
+        }
+        /* Grid Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--mu-red);
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--mu-red);
+        }
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: var(--mu-dark);
+            color: var(--text-light);
+        }
+        /* Footer */
+        footer {
+            background-color: var(--mu-dark);
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🔴 MANCHESTER UNITED</div>
+        <nav>
+            <a href="#news">ข่าวสาร</a>
+            <a href="#squad">นักเตะ</a>
+            <a href="#fixtures">ตารางแข่ง</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>GLORY GLORY MAN UNITED</h1>
+        <p>ยินดีต้อนรับสู่เว็บไซต์รวบรวมข้อมูล ข่าวสาร และตารางการแข่งขันของทัพปีศาจแดง</p>
+        <a href="#fixtures" class="btn">ดูโปรแกรมการแข่งขัน</a>
+    </section>
+
+    <div class="container">
+        <!-- ข่าวสาร -->
+        <h2 id="news" class="section-title">ข่าวสารล่าสุด</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>อัปเดตความพร้อมก่อนเกม</h3>
+                <p>เช็กสภาพความฟิตของนักเตะตัวหลักก่อนลงสนามในศึกพรีเมียร์ลีกสุดสัปดาห์นี้ที่โอลด์ แทรฟฟอร์ด</p>
+            </div>
+            <div class="card">
+                <h3>สรุปผลการแข่งขัน</h3>
+                <p>เก็บตกประเด็นสำคัญหลังเกม พร้อมบทสัมภาษณ์ผู้จัดการทีมและผู้เล่นยอดเยี่ยมประจำนัด</p>
+            </div>
+            <div class="card">
+                <h3>ดาวรุ่งน่าจับตามอง</h3>
+                <p>ส่องฟอร์มแข้งอะคาเดมี่ที่กำลังก้าวขึ้นมาสร้างผลงานโดดเด่นกับทีมชุดใหญ่ในฤดูกาลนี้</p>
+            </div>
+        </div>
+
+        <!-- รายชื่อนักเตะตัวอย่าง -->
+        <h2 id="squad" class="section-title">ขุมกำลังหลัก</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>ผู้รักษาประตู (GK)</h3>
+                <p>• อ็องเดร โอนาน่า (#24)<br>• อัลตาย บายินดีร์ (#1)</p>
+            </div>
+            <div class="card">
+                <h3>กองหลัง (DEF)</h3>
+                <p>• ลิซานโดร มาร์ติเนซ (#6)<br>• มาต์ไตส์ เดอ ลิกต์ (#4)<br>• ดิโอโก้ ดาโลต์ (#20)</p>
+            </div>
+            <div class="card">
+                <h3>กองกลาง & กองหน้า (MID / FWD)</h3>
+                <p>• บรูโน่ แฟร์นันด์ส (#8)<br>• ค็อบบี้ เมนู (#37)<br>• อเลฮานโดร การ์นาโช่ (#17)<br>• ราสมุส ฮอยลุนด์ (#9)</p>
+            </div>
+        </div>
+
+        <!-- ตารางการแข่งขัน -->
+        <h2 id="fixtures" class="section-title">โปรแกรมการแข่งขันถัดไป</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>วันที่</th>
+                    <th>รายการ</th>
+                    <th>คู่แข่งขัน</th>
+                    <th>สนาม</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>เร็วๆ นี้</td>
+                    <td>Premier League</td>
+                    <td>Manchester United vs คู่แข่ง</td>
+                    <td>Old Trafford</td>
+                </tr>
+                <tr>
+                    <td>เร็วๆ นี้</td>
+                    <td>Premier League</td>
+                    <td>คู่แข่ง vs Manchester United</td>
+                    <td>เยือน</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Manchester United Fan Page | สร้างขึ้นเพื่อแฟนบอลปีศาจแดง</p>
+    </footer>
+
+</body>
+</html>
